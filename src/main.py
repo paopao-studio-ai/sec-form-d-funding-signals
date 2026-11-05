@@ -16,6 +16,7 @@ from typing import Any
 
 from apify import Actor
 
+from .ppe_guard import check_charge_events
 from .formd import (SEC, RateLimiter, apply_tracking, fetch_index, make_client, matches, parse_form_d, plan_run,
                     prefilter_index, primary_doc_url, prior_edgar_filings, resolve_dates, score_filing,
                     update_issuers, _get, _lst)
@@ -116,6 +117,7 @@ def _scan(inp: dict, seen: set[str] | None, log, tracked: set[str] | None = None
 
 async def main() -> None:
     async with Actor:
+        check_charge_events(["filing"])  # loud WARNING if a PPE event would not be billed
         raw: dict[str, Any] = await Actor.get_input() or {}
         inp, sample = plan_run(raw)
         if sample:
