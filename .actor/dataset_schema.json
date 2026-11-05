@@ -1,44 +1,450 @@
 {
   "actorSpecification": 1,
-  "fields": {},
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "description": "Loose schema generated from real runs: every field is optional and may be null; extra fields are allowed.",
+    "properties": {
+      "accession_number": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "amount_sold_delta_usd": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "category": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "change_type": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "cik": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "company_name": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "date_of_first_sale": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "days_first_sale_to_filing": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "edgar_company_url": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "entity_type": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "federal_exemptions": {
+        "type": [
+          "array",
+          "null"
+        ]
+      },
+      "filed_date": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "filing_url": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "finders_fees_usd": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "first_sale_yet_to_occur": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "form_type": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "has_non_accredited_investors": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "incorporated_within_5_years": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "industry_group": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "investment_fund_type": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "investors_count": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "is_amendment": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "is_first_edgar_filing": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "is_operating_company": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "is_rule_506c_general_solicitation": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "issuer_city": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "issuer_first_seen_at": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "issuer_state": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "issuer_state_name": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "jurisdiction_of_inc": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "minimum_investment_usd": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "more_than_one_year": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "offering_amount_indefinite": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "percent_sold": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "previous_accession_number": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "previous_amount_sold_usd": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "previous_filed_date": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "prior_edgar_filings": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "related_person_roles": {
+        "type": [
+          "object",
+          "null"
+        ]
+      },
+      "related_persons_count": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "revenue_range": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "sales_commissions_usd": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "score_components": {
+        "type": [
+          "object",
+          "null"
+        ]
+      },
+      "score_reasons": {
+        "type": [
+          "array",
+          "null"
+        ]
+      },
+      "securities_offered": {
+        "type": [
+          "array",
+          "null"
+        ]
+      },
+      "signal_score": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "signal_tier": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "stage_hint": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "total_amount_sold_usd": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "total_offering_amount_usd": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "total_remaining_usd": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "type": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "uses_placement_agent": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "xml_url": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "year_of_inc": {
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    "additionalProperties": true
+  },
   "views": {
     "filings": {
       "title": "Funding filings",
       "transformation": {
-        "fields": ["company_name", "filed_date", "total_amount_sold_usd", "total_offering_amount_usd", "stage_hint",
-          "industry_group", "issuer_state", "issuer_city", "year_of_inc", "incorporated_within_5_years",
-          "date_of_first_sale", "days_first_sale_to_filing", "investors_count", "securities_offered",
-          "is_rule_506c_general_solicitation", "uses_placement_agent", "revenue_range", "category", "cik", "accession_number",
-          "filing_url", "edgar_company_url"]
+        "fields": [
+          "company_name",
+          "filed_date",
+          "total_amount_sold_usd",
+          "total_offering_amount_usd",
+          "stage_hint",
+          "industry_group",
+          "issuer_state",
+          "issuer_city",
+          "year_of_inc",
+          "incorporated_within_5_years",
+          "date_of_first_sale",
+          "days_first_sale_to_filing",
+          "investors_count",
+          "securities_offered",
+          "is_rule_506c_general_solicitation",
+          "uses_placement_agent",
+          "revenue_range",
+          "category",
+          "cik",
+          "accession_number",
+          "filing_url",
+          "edgar_company_url"
+        ]
       },
       "display": {
         "component": "table",
         "properties": {
-          "total_amount_sold_usd": {"label": "Raised (USD)", "format": "number"},
-          "total_offering_amount_usd": {"label": "Offering size (USD)", "format": "number"},
-          "filing_url": {"label": "Filing", "format": "link"},
-          "edgar_company_url": {"label": "EDGAR company", "format": "link"}
+          "total_amount_sold_usd": {
+            "label": "Raised (USD)",
+            "format": "number"
+          },
+          "total_offering_amount_usd": {
+            "label": "Offering size (USD)",
+            "format": "number"
+          },
+          "filing_url": {
+            "label": "Filing",
+            "format": "link"
+          },
+          "edgar_company_url": {
+            "label": "EDGAR company",
+            "format": "link"
+          }
         }
       }
     },
     "signals": {
       "title": "Scored signals and changes",
       "transformation": {
-        "fields": ["signal_score", "signal_tier", "change_type", "company_name", "filed_date", "total_amount_sold_usd",
-          "amount_sold_delta_usd", "previous_amount_sold_usd", "previous_filed_date", "is_first_edgar_filing",
-          "prior_edgar_filings", "industry_group", "issuer_state", "year_of_inc", "score_reasons", "form_type", "cik",
-          "accession_number", "filing_url"]
+        "fields": [
+          "signal_score",
+          "signal_tier",
+          "change_type",
+          "company_name",
+          "filed_date",
+          "total_amount_sold_usd",
+          "amount_sold_delta_usd",
+          "previous_amount_sold_usd",
+          "previous_filed_date",
+          "is_first_edgar_filing",
+          "prior_edgar_filings",
+          "industry_group",
+          "issuer_state",
+          "year_of_inc",
+          "score_reasons",
+          "form_type",
+          "cik",
+          "accession_number",
+          "filing_url"
+        ]
       },
       "display": {
         "component": "table",
         "properties": {
-          "signal_score": {"label": "Score", "format": "number"},
-          "total_amount_sold_usd": {"label": "Raised (USD)", "format": "number"},
-          "amount_sold_delta_usd": {"label": "Change in raised (USD)", "format": "number"},
-          "previous_amount_sold_usd": {"label": "Previously raised (USD)", "format": "number"},
-          "is_first_edgar_filing": {"label": "First EDGAR filing", "format": "boolean"},
-          "score_reasons": {"label": "Why", "format": "array"},
-          "filing_url": {"label": "Filing", "format": "link"}
+          "signal_score": {
+            "label": "Score",
+            "format": "number"
+          },
+          "total_amount_sold_usd": {
+            "label": "Raised (USD)",
+            "format": "number"
+          },
+          "amount_sold_delta_usd": {
+            "label": "Change in raised (USD)",
+            "format": "number"
+          },
+          "previous_amount_sold_usd": {
+            "label": "Previously raised (USD)",
+            "format": "number"
+          },
+          "is_first_edgar_filing": {
+            "label": "First EDGAR filing",
+            "format": "boolean"
+          },
+          "score_reasons": {
+            "label": "Why",
+            "format": "array"
+          },
+          "filing_url": {
+            "label": "Filing",
+            "format": "link"
+          }
         }
       }
     }
