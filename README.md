@@ -183,6 +183,7 @@ Use this when you want **every new US private round, fast and cheap, straight fr
 - [NCUA Credit Union Call Report Scraper](https://apify.com/goldenrod_serrano/ncua-call-report) — every US credit union's 5300 call report (net worth, growth, risk flags, exits), quarterly.
 - [ATS Jobs Monitor for Recruiter BD](https://apify.com/goldenrod_serrano/ats-hiring-signals) — new and closed jobs from Greenhouse, Lever, Ashby, Workable, SmartRecruiters and Recruitee, with hiring signals per company.
 - [Workday Jobs Monitor for Recruiter BD](https://apify.com/goldenrod_serrano/workday-hiring-signals) — the same for companies hiring on Workday, with a country filter.
+- [Shopify → QuickBooks Online Reconciliation](https://apify.com/goldenrod_serrano/shopify-qbo-reconciliation) — Shopify order/payout CSV vs QuickBooks Online export: missing, duplicate, amount, tax/shipping and refund discrepancies for ecommerce finance ops.
 
 Funding + SEC review letters + new job postings = three strong "they're about to buy / under pressure" signals.
 
